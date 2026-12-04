@@ -1,0 +1,12 @@
+### Barnskoj
+- [Hem](Home)
+- [Systemöversikt](Systemoversikt)
+- [Originalbilder](Bildbibliotek)
+- [Bildindex – 526 behov](Bildindex)
+- [Universumkällor](Universumkallor)
+- [Copyright och CC](Rattighetsmatris)
+- [Forskning och källor](Forskning-och-kallor)
+- [Aktiviteter](Aktiviteter)
+- [Rättigheter](Rattigheter)
+- [DevOps / WP-grind](DevOps)
+- [CDX](CDX)
